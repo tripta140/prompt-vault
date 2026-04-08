@@ -1,0 +1,215 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: var(--space-md) 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  transition: var(--transition-base);
+}
+
+.header.scrolled {
+  background: rgba(0, 0, 0, 0.85);
+  padding: var(--space-sm) 0;
+}
+
+.headerInner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: var(--font-brand);
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: #908686;
+  letter-spacing: 0;
+  text-transform: none;
+  position: relative;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.navLink {
+  font-family: var(--font-label);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: var(--transition-base);
+  position: relative;
+  padding: var(--space-xs) 0;
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--accent-cyan);
+  transition: width var(--transition-base);
+}
+
+.navLink:hover {
+  color: var(--text-primary);
+}
+
+.navLink:hover::after {
+  width: 100%;
+}
+
+.navLink.active {
+  color: var(--accent-cyan);
+}
+
+.navLink.active::after {
+  width: 100%;
+}
+
+.menuBtn {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  transition: var(--transition-base);
+}
+
+.menuBtn:active {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.menuBtn span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--text-primary);
+  transition: var(--transition-base);
+  border-radius: 2px;
+}
+
+.mobileNav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.97);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xl);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.35s ease, visibility 0.35s ease;
+}
+
+.mobileNav.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.mobileNavLink {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: var(--transition-base);
+  padding: var(--space-md) var(--space-xl);
+  border-radius: var(--radius-md);
+  min-width: 200px;
+  text-align: center;
+  position: relative;
+}
+
+.mobileNav.open .mobileNavLink {
+  animation: fadeInUp 0.4s ease both;
+}
+
+.mobileNav.open .mobileNavLink:nth-child(2) { animation-delay: 0.05s; }
+.mobileNav.open .mobileNavLink:nth-child(3) { animation-delay: 0.1s; }
+.mobileNav.open .mobileNavLink:nth-child(4) { animation-delay: 0.15s; }
+
+.mobileNavLink:active {
+  color: var(--accent-cyan);
+  background: rgba(255, 166, 0, 0.08);
+}
+
+.closeBtn {
+  position: absolute;
+  top: var(--space-lg);
+  right: var(--space-lg);
+  font-size: 1.8rem;
+  color: var(--text-secondary);
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: var(--transition-base);
+}
+
+.closeBtn:active {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: var(--space-sm) 0;
+  }
+
+  .headerInner {
+    padding: 0 var(--space-md);
+  }
+
+  .logo {
+    font-size: 1.4rem;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .menuBtn {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.2rem;
+  }
+
+  .headerInner {
+    padding: 0 var(--space-sm);
+  }
+
+  .mobileNavLink {
+    font-size: 1.5rem;
+  }
+}

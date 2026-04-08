@@ -1,0 +1,134 @@
+.step {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2xl);
+  padding: var(--space-2xl) 0;
+}
+
+.step.reverse {
+  flex-direction: row-reverse;
+}
+
+.stepVideo {
+  flex: 0 0 280px;
+  width: 280px;
+  height: 280px;
+  position: relative;
+}
+
+.lottieContainer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.glowAura {
+  position: absolute;
+  inset: -20%;
+  background: radial-gradient(circle, var(--accent-cyan-glow) 0%, transparent 70%);
+  pointer-events: none;
+  animation: pulse-glow 4s ease-in-out infinite;
+  z-index: -1;
+}
+
+.floating {
+  animation: float 6s ease-in-out infinite;
+}
+
+.stepContent {
+  flex: 1;
+}
+
+.stepNumber {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  opacity: 0.2;
+  line-height: 1;
+  margin-bottom: var(--space-sm);
+}
+
+.stepTitle {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: var(--space-sm);
+}
+
+.stepDesc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  max-width: 400px;
+}
+
+.divider {
+  width: 2px;
+  height: 60px;
+  background: linear-gradient(to bottom, var(--accent-cyan-glow), transparent);
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .step, .step.reverse {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-lg);
+    padding: var(--space-lg) 0;
+  }
+
+  .stepVideo {
+    flex: 0 0 180px;
+    width: 180px;
+    height: 180px;
+  }
+
+  .stepNumber {
+    font-size: 3rem;
+  }
+
+  .stepTitle {
+    font-size: 1.25rem;
+  }
+
+  .stepDesc {
+    max-width: 100%;
+    font-size: 0.88rem;
+    margin: 0 auto;
+  }
+
+  .divider {
+    height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .step, .step.reverse {
+    padding: var(--space-md) 0;
+    gap: var(--space-md);
+  }
+
+  .stepVideo {
+    flex: 0 0 140px;
+    width: 140px;
+    height: 140px;
+  }
+
+  .stepNumber {
+    font-size: 2.5rem;
+  }
+
+  .stepTitle {
+    font-size: 1.1rem;
+  }
+
+  .stepDesc {
+    font-size: 0.82rem;
+  }
+
+  .divider {
+    height: 30px;
+  }
+}

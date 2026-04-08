@@ -1,0 +1,240 @@
+.showcasePage {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.label {
+  color: #FFA600;
+  font-family: var(--font-quicksand);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: #fff;
+  margin-bottom: 20px;
+  line-height: 1.1;
+  font-weight: 800;
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.showcaseCard {
+  background: rgba(44, 38, 30, 0.3);
+  border: 1px solid rgba(255, 166, 0, 0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.showcaseCard:hover {
+  transform: translateY(-10px);
+  border-color: rgba(255, 166, 0, 0.4);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(255, 166, 0, 0.1);
+}
+
+.imageWrap {
+  aspect-ratio: 4 / 3;
+  width: 100%;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.showcaseCard:hover .image {
+  transform: scale(1.05);
+}
+
+.cardContent {
+  padding: 24px;
+}
+
+.cardTitle {
+  color: #fff;
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.cardAuthor {
+  color: #FFA600;
+  font-size: 0.95rem;
+  font-family: var(--font-quicksand);
+  font-weight: 600;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.cardDesc {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.statsSection {
+  margin-top: 100px;
+  padding: 60px;
+  background: radial-gradient(circle at center, rgba(255, 166, 0, 0.05) 0%, transparent 70%);
+  border-radius: 40px;
+  text-align: center;
+}
+
+.statsGrid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.statItem h3 {
+  font-size: 3rem;
+  color: #FFA600;
+  margin-bottom: 5px;
+}
+
+.statItem p {
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .showcasePage {
+    padding: 40px 16px;
+  }
+
+  .header {
+    margin-bottom: 40px;
+  }
+
+  .title {
+    font-size: clamp(1.6rem, 5vw, 2.5rem);
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .showcaseCard:hover {
+    transform: none;
+  }
+
+  .showcaseCard:active {
+    transform: scale(0.98);
+    border-color: rgba(255, 166, 0, 0.3);
+  }
+
+  .cardContent {
+    padding: 16px;
+  }
+
+  .cardTitle {
+    font-size: 1.2rem;
+  }
+
+  .cardAuthor {
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+  }
+
+  .cardDesc {
+    font-size: 0.88rem;
+  }
+
+  .statsSection {
+    margin-top: 60px;
+    padding: 40px 20px;
+    border-radius: 24px;
+  }
+
+  .statsGrid {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .statItem h3 {
+    font-size: 2.2rem;
+  }
+
+  .statItem p {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .showcasePage {
+    padding: 24px 12px;
+  }
+
+  .header {
+    margin-bottom: 30px;
+  }
+
+  .title {
+    font-size: clamp(1.4rem, 6vw, 2rem);
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    font-size: 0.88rem;
+  }
+
+  .grid {
+    gap: 14px;
+  }
+
+  .imageWrap {
+    aspect-ratio: 16 / 10;
+  }
+
+  .cardContent {
+    padding: 14px;
+  }
+
+  .cardTitle {
+    font-size: 1.05rem;
+  }
+
+  .statsSection {
+    margin-top: 40px;
+    padding: 30px 16px;
+    border-radius: 16px;
+  }
+
+  .statItem h3 {
+    font-size: 1.8rem;
+  }
+}

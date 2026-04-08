@@ -1,0 +1,26 @@
+.videoContainer {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background: #000000;
+}
+
+.videoContainer video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  mix-blend-mode: screen;
+}
+
+.glowAura {
+  position: absolute;
+  inset: -20%;
+  background: radial-gradient(circle, var(--accent-cyan-glow) 0%, transparent 70%);
+  pointer-events: none;
+  animation: pulse-glow 4s ease-in-out infinite;
+  z-index: -1;
+}
+
+.floating {
+  animation: float 6s ease-in-out infinite;
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Cyberpunk Oasis",
+    "author": "@neon_dreams",
+    "description": "A lush, bioluminescent jungle hidden beneath the neon skyscrapers of a rain-soaked metropolis. Generated using the 'Neon Jungle' prompt.",
+    "image": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?q=80&w=1000&auto=format&fit=crop"
+  },
+  {
+    "title": "The Alchemist's Study",
+    "author": "@spellcaster",
+    "description": "Dusty tomes and glowing potions clutter a sunlit attic. The 'Ancient Wisdom' prompt perfectly captured the atmospheric lighting.",
+    "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=1000&auto=format&fit=crop"
+  },
+  {
+    "title": "Celestial Voyager",
+    "author": "@astral_travel",
+    "description": "An astronaut drifting through a nebula of cosmic jellyfish. The 'Stardust Pulse' prompt creates incredible color transitions.",
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1000&auto=format&fit=crop"
+  },
+  {
+    "title": "Victorian Steampunk",
+    "author": "@steam_lord",
+    "description": "Intricate clockwork mechanisms and brass pipes weaving through a grand ballroom. Generated with our 'Brass heart' prompt set.",
+    "image": "https://images.unsplash.com/photo-1534067783941-51c9c23ecefd?q=80&w=1000&auto=format&fit=crop"
+  },
+  {
+    "title": "Forest Spirit",
+    "author": "@woodland_fay",
+    "description": "A ethereal deer-like creature made of roots and moss. 'Nature Guardian' prompt is one of our community's favorites.",
+    "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=1000&auto=format&fit=crop"
+  }
+]

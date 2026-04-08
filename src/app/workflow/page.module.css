@@ -1,0 +1,84 @@
+.workflowPage {
+  padding: var(--space-4xl) 0;
+}
+
+.pageHeader {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto var(--space-3xl);
+  padding: 0 var(--space-xl);
+}
+
+.pageLabel {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--accent-cyan);
+  margin-bottom: var(--space-sm);
+}
+
+.pageTitle {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: var(--space-md);
+}
+
+.pageSub {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.stepsContainer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+}
+
+@media (max-width: 768px) {
+  .workflowPage {
+    padding: var(--space-xl) 0;
+  }
+
+  .pageHeader {
+    margin-bottom: var(--space-xl);
+    padding: 0 var(--space-lg);
+  }
+
+  .pageTitle {
+    font-size: 1.8rem;
+    margin-bottom: var(--space-sm);
+  }
+
+  .pageSub {
+    font-size: 0.92rem;
+  }
+
+  .stepsContainer {
+    padding: 0 var(--space-lg);
+  }
+}
+
+@media (max-width: 480px) {
+  .pageHeader {
+    padding: 0 var(--space-md);
+  }
+
+  .pageTitle {
+    font-size: 1.5rem;
+  }
+
+  .pageLabel {
+    font-size: 0.7rem;
+  }
+
+  .pageSub {
+    font-size: 0.85rem;
+  }
+
+  .stepsContainer {
+    padding: 0 var(--space-md);
+  }
+}

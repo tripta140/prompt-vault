@@ -1,0 +1,127 @@
+.explorePage {
+  padding: var(--space-3xl) 0;
+}
+
+.pageHeader {
+  max-width: 1280px;
+  margin: 0 auto var(--space-2xl);
+  padding: 0 var(--space-xl);
+  text-align: center;
+}
+
+.pageLabel {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--accent-cyan);
+  margin-bottom: var(--space-sm);
+}
+
+.pageTitle {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: var(--space-xl);
+}
+
+.highlight {
+  color: #FFA600;
+}
+
+.controls {
+  max-width: 1280px;
+  margin: 0 auto var(--space-2xl);
+  padding: 0 var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.searchWrapper {
+  width: 100%;
+  max-width: 500px;
+}
+
+.filterBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: var(--space-md);
+}
+
+.countInfo {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  flex: 1;
+  text-align: center;
+}
+
+.galleryWrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+}
+
+@media (max-width: 768px) {
+  .explorePage {
+    padding: var(--space-xl) 0;
+  }
+
+  .pageHeader {
+    margin-bottom: var(--space-xl);
+    padding: 0 var(--space-lg);
+  }
+
+  .pageLabel {
+    font-size: 0.7rem;
+  }
+
+  .pageTitle {
+    font-size: 2rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .controls {
+    padding: 0 var(--space-lg);
+    margin-bottom: var(--space-xl);
+    gap: var(--space-md);
+  }
+
+  .searchWrapper {
+    max-width: 100%;
+  }
+
+  .galleryWrap {
+    padding: 0 var(--space-lg);
+  }
+}
+
+@media (max-width: 480px) {
+  .explorePage {
+    padding: var(--space-md) 0;
+  }
+
+  .pageHeader {
+    padding: 0 var(--space-md);
+  }
+
+  .pageTitle {
+    font-size: 1.6rem;
+  }
+
+  .pageLabel {
+    font-size: 0.65rem;
+  }
+
+  .controls {
+    padding: 0 var(--space-md);
+  }
+
+  .galleryWrap {
+    padding: 0 var(--space-md);
+  }
+}
